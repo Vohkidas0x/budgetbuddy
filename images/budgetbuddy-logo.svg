@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" role="img">
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27d8ca"/>
+      <stop offset="1" stop-color="#baff5a"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="7" width="42" height="42" rx="14" fill="#102235" stroke="#294156" stroke-width="2"/>
+  <path d="M14 30h18v10H14zM14 25l9-7 9 7" fill="none" stroke="url(#mark)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="29" cy="33" r="2" fill="#baff5a"/>
+  <text x="57" y="38" fill="#f4f8fc" font-family="Poppins, Inter, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.6">BudgetBuddy</text>
+</svg>

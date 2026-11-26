@@ -10,20 +10,47 @@ https://www.tooplate.com/view/2135-mini-finance
   CUSTOM PROPERTIES ( VARIABLES )             
 -----------------------------------------*/
 :root {
-  --white-color:                  #ffffff;
-  --primary-color:                #E63946;
-  --secondary-color:              #F1FAEE;
-  --section-bg-color:             #ececec;
-  --primary-bg-color:             #E63946;
-  --custom-btn-bg-color:          #A8DADC;
-  --custom-btn-bg-hover-color:    #1D3557;
-  --heading-color:                #1D3557;
-  --dark-color:                   #000000;
-  --p-color:                      #717275;
-  --border-color:                 #e0e0e5;
-  --link-hover-color:             #E63946;
+  --white-color:                  #eaf2f8;
+  --primary-color:                #27d8ca;
+  --secondary-color:              #142a3d;
+  --section-bg-color:             #081522;
+  --primary-bg-color:             #103340;
+  --custom-btn-bg-color:          #baff5a;
+  --custom-btn-bg-hover-color:    #27d8ca;
+  --heading-color:                #f4f8fc;
+  --dark-color:                   #eaf2f8;
+  --p-color:                      #a5b7c8;
+  --border-color:                 #294156;
+  --link-hover-color:             #d4ff8a;
+  --body-bg-color:                #081522;
+  --surface-color:                #102235;
+  --surface-raised-color:         #152b3e;
+  --input-bg-color:               #0b1a29;
+  --button-text-color:            #07131d;
+  --success-color:                #7cf29a;
+  --danger-color:                 #ff758c;
+  --chart-teal-color:             #27d8ca;
+  --chart-green-color:            #baff5a;
+  --chart-blue-color:             #73aaff;
+  --background-alt-color:         #0d2130;
+  --teal-glow-color:              rgba(39, 216, 202, 0.12);
+  --green-glow-color:             rgba(186, 255, 90, 0.07);
+  --page-gradient:                radial-gradient(ellipse at 12% 18%, var(--teal-glow-color) 0%, transparent 38%), radial-gradient(ellipse at 88% 78%, var(--green-glow-color) 0%, transparent 42%), linear-gradient(135deg, var(--body-bg-color), var(--background-alt-color), var(--body-bg-color));
+  --card-shadow:                  0 12px 32px rgba(0, 0, 0, 0.22), 0 0 20px rgba(39, 216, 202, 0.07);
+  --button-shadow:                0 0 18px rgba(186, 255, 90, 0.14);
+  --focus-shadow:                 0 0 0 0.2rem rgba(39, 216, 202, 0.22);
+  --grid-color:                   rgba(165, 183, 200, 0.16);
 
-  --body-font-family:             'Unbounded';
+  --bs-body-bg:                   var(--body-bg-color);
+  --bs-body-color:                var(--white-color);
+  --bs-border-color:              var(--border-color);
+  --bs-secondary-color:           var(--p-color);
+  --bs-tertiary-bg:               var(--surface-color);
+  --bs-link-color:                var(--primary-color);
+  --bs-link-hover-color:          var(--link-hover-color);
+
+  --body-font-family:             'Inter', sans-serif;
+  --heading-font-family:          'Poppins', sans-serif;
 
   --h1-font-size:                 74px;
   --h2-font-size:                 46px;
@@ -46,7 +73,8 @@ https://www.tooplate.com/view/2135-mini-finance
 }
 
 body {
-  background-color: var(--white-color);
+  background-color: var(--body-bg-color);
+  color: var(--white-color);
   font-family: var(--body-font-family); 
 }
 
@@ -55,12 +83,14 @@ body {
   TYPOGRAPHY               
 -----------------------------------------*/
 
+h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
   color: var(--heading-color);
+  font-family: var(--heading-font-family);
 }
 
 h1,
@@ -585,8 +615,8 @@ strong {
 
 .custom-block-balance::before {
   content: "";
-  background: var(--custom-btn-bg-color);
-  background: #ff0000;
+  background: var(--primary-color);
+  opacity: 0.14;
   border-radius: 100%;
   width: 200px;
   height: 200px;
@@ -598,8 +628,8 @@ strong {
 
 .custom-block-balance::after {
   content: "";
-  background: var(--primary-color);
-  background: #ffa500;
+  background: var(--custom-btn-bg-color);
+  opacity: 0.12;
   border-radius: 100%;
   width: 180px;
   height: 180px;
@@ -711,7 +741,7 @@ strong {
 }
 
 .custom-block-exchange .border-bottom {
-  border-bottom: 1px solid #c6e5e7 !important;
+  border-bottom: 1px solid var(--border-color) !important;
 }
 
 .custom-block-exchange h6 {
@@ -792,7 +822,7 @@ strong {
   SEARCH, PROFILE FORM               
 -----------------------------------------*/
 .profile-form .input-group .form-control {
-  background: #e9ecef;
+  background: var(--input-bg-color);
 }
 
 .profile-form .profile-image {
@@ -1090,6 +1120,10 @@ strong {
     font-size: var(--menu-font-size);
   }
 
+  .brand-logo {
+    width: 160px;
+  }
+
   .custom-block .profile-image {
     width: 32px;
     height: 32px;
@@ -1145,5 +1179,422 @@ strong {
   .profile-rounded-icon {
     font-size: var(--h6-font-size);
   }
+}
+
+/*---------------------------------------
+  BUDGETBUDDY DARK THEME
+-----------------------------------------*/
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--body-bg-color);
+  background-image: var(--page-gradient);
+  background-size: 180% 180%;
+  background-attachment: fixed;
+  animation: budgetbuddy-gradient-shift 28s ease-in-out infinite;
+  color: var(--white-color);
+}
+
+.main-wrapper {
+  background: transparent;
+}
+
+@keyframes budgetbuddy-gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%, 100% 50%, 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%, 0% 50%, 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+}
+
+.navbar,
+.sidebar {
+  background-color: var(--surface-color);
+}
+
+.navbar {
+  border-bottom-color: var(--border-color);
+}
+
+.sidebar {
+  border-right: 1px solid var(--border-color);
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+  color: var(--heading-color);
+}
+
+.brand-logo {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
+.navbar-brand i,
+.navbar .nav-link {
+  color: var(--primary-color);
+}
+
+.bg-white {
+  background-color: var(--surface-color) !important;
+}
+
+.text-white {
+  color: var(--heading-color) !important;
+}
+
+.text-muted {
+  color: var(--p-color) !important;
+}
+
+.text-success {
+  color: var(--success-color) !important;
+}
+
+.text-danger {
+  color: var(--danger-color) !important;
+}
+
+.border-start,
+.border-bottom {
+  border-color: var(--border-color) !important;
+}
+
+.custom-block,
+.featured-box,
+.tab-content,
+.dropdown-menu,
+.account-table,
+.profile-rounded {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-medium);
+  box-shadow: var(--card-shadow);
+}
+
+.custom-block {
+  background-color: var(--surface-raised-color);
+}
+
+.custom-block.bg-white,
+.tab-content {
+  background-color: var(--surface-color) !important;
+}
+
+.custom-block.primary-bg {
+  background: linear-gradient(135deg, var(--primary-bg-color), var(--surface-color));
+}
+
+.featured-box {
+  background-color: var(--surface-raised-color);
+}
+
+.custom-block-bottom {
+  background-color: var(--primary-bg-color);
+}
+
+.custom-block-icon {
+  background-color: var(--surface-color);
+  color: var(--custom-btn-bg-color);
+}
+
+.custom-block-icon:hover {
+  background-color: var(--primary-color);
+  color: var(--button-text-color);
+}
+
+.custom-block p,
+.custom-block-numbers span {
+  color: var(--white-color);
+}
+
+.custom-block-exchange,
+.custom-block-contact {
+  background-color: var(--surface-raised-color);
+}
+
+.custom-block-transactions p a {
+  color: var(--heading-color);
+}
+
+.custom-block-transactions p a:hover,
+.custom-block-profile p a:hover {
+  color: var(--primary-color);
+}
+
+.custom-block-contact p a {
+  color: var(--primary-color);
+}
+
+.custom-block-contact p a:hover {
+  color: var(--link-hover-color);
+}
+
+.custom-block-edit-icon {
+  color: var(--button-text-color);
+}
+
+.custom-block-edit-icon:hover {
+  background-color: var(--primary-color);
+  color: var(--button-text-color);
+}
+
+.dropdown-menu {
+  background-color: var(--surface-color);
+  border-color: var(--border-color);
+}
+
+.navbar-nav .dropdown-menu {
+  border-color: var(--border-color);
+}
+
+.dropdown .dropdown-item {
+  color: var(--p-color);
+}
+
+.dropdown .dropdown-item:hover,
+.dropdown .dropdown-item:focus {
+  background-color: var(--primary-bg-color);
+  color: var(--heading-color);
+}
+
+.dropdown .dropdown-menu-social .dropdown-item:hover {
+  background-color: var(--surface-raised-color);
+  color: var(--heading-color);
+}
+
+.dropdown-menu-profile-thumb a {
+  color: var(--primary-color);
+}
+
+.notifications-block-wrap small {
+  background-color: var(--primary-bg-color);
+  color: var(--heading-color);
+}
+
+.dropdown .notifications-block .dropdown-item:hover {
+  background-color: transparent;
+}
+
+.notifications-icon-wrap {
+  background-color: var(--primary-bg-color);
+}
+
+.notifications-icon {
+  color: var(--primary-color);
+}
+
+.custom-btn {
+  background-color: var(--custom-btn-bg-color);
+  box-shadow: var(--button-shadow);
+  color: var(--button-text-color);
+}
+
+.custom-btn:hover,
+.custom-btn:focus {
+  background-color: var(--primary-color);
+  color: var(--button-text-color);
+}
+
+.custom-border-btn {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.custom-border-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--button-text-color);
+}
+
+.custom-btn-bg-white {
+  border-color: var(--border-color);
+  color: var(--heading-color);
+}
+
+#sidebarMenu .nav-link {
+  color: var(--p-color);
+}
+
+#sidebarMenu .nav-link.active,
+#sidebarMenu .nav-link:hover {
+  background-color: var(--primary-bg-color);
+  color: var(--custom-btn-bg-color);
+}
+
+.navbar-toggler {
+  background-color: var(--primary-color);
+}
+
+.nav-tabs {
+  border-bottom-color: var(--border-color);
+}
+
+.nav-tabs .nav-link {
+  color: var(--p-color);
+}
+
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-link:focus,
+.nav-tabs .nav-link:hover {
+  border-bottom-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.form-control,
+.form-select,
+.profile-form .input-group .form-control {
+  background-color: var(--input-bg-color);
+  border-color: var(--border-color);
+  color: var(--white-color);
+}
+
+.form-control::placeholder {
+  color: var(--p-color);
+  opacity: 1;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--input-bg-color);
+  border-color: var(--primary-color);
+  box-shadow: var(--focus-shadow);
+  color: var(--white-color);
+}
+
+.form-check-label {
+  color: var(--p-color);
+}
+
+.form-check-input {
+  background-color: var(--input-bg-color);
+  border-color: var(--border-color);
+}
+
+.form-check-input:checked {
+  background-color: var(--custom-btn-bg-color);
+  border-color: var(--custom-btn-bg-color);
+}
+
+.custom-form button[type="submit"] {
+  background-color: var(--custom-btn-bg-color);
+  color: var(--button-text-color);
+}
+
+.custom-form button[type="submit"]:hover,
+.custom-form button[type="submit"]:focus {
+  background-color: var(--primary-color);
+  color: var(--button-text-color);
+}
+
+.account-table {
+  --bs-table-bg: var(--surface-color);
+  --bs-table-color: var(--white-color);
+  --bs-table-striped-bg: var(--surface-raised-color);
+  --bs-table-striped-color: var(--white-color);
+  background-color: var(--surface-color);
+  color: var(--white-color);
+}
+
+.account-table thead {
+  background-color: var(--primary-bg-color);
+  color: var(--heading-color);
+}
+
+.account-table tbody tr:nth-child(odd) {
+  background-color: var(--surface-raised-color);
+}
+
+.account-table tbody tr:nth-child(even) {
+  background-color: var(--surface-color);
+}
+
+.account-table td,
+.account-table th {
+  color: var(--white-color);
+}
+
+.badge.text-bg-success {
+  background-color: var(--success-color) !important;
+  color: var(--button-text-color) !important;
+}
+
+.badge.text-bg-danger {
+  background-color: var(--danger-color) !important;
+  color: var(--button-text-color) !important;
+}
+
+.page-link {
+  background-color: var(--surface-color);
+  border-color: var(--border-color);
+  color: var(--p-color);
+}
+
+.page-link:hover,
+.page-item:first-child .page-link:hover,
+.page-item:last-child .page-link:hover,
+.active > .page-link,
+.page-link.active {
+  background-color: var(--custom-btn-bg-color);
+  border-color: var(--custom-btn-bg-color);
+  color: var(--button-text-color);
+}
+
+.site-footer,
+.copyright-text {
+  color: var(--p-color);
+}
+
+.apexcharts-canvas,
+.apexcharts-canvas text,
+.apexcharts-tooltip,
+.apexcharts-legend-text {
+  font-family: var(--body-font-family) !important;
+}
+
+.apexcharts-text tspan,
+.apexcharts-legend-text,
+.apexcharts-xaxis-label,
+.apexcharts-yaxis-label {
+  fill: var(--p-color) !important;
+}
+
+.apexcharts-gridline {
+  stroke: var(--grid-color) !important;
+}
+
+.apexcharts-tooltip.apexcharts-theme-dark {
+  background-color: var(--surface-raised-color) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--card-shadow);
+  color: var(--white-color);
+}
+
+.apexcharts-tooltip.apexcharts-theme-dark .apexcharts-tooltip-title {
+  background-color: var(--surface-color);
+  border-bottom-color: var(--border-color);
+  color: var(--heading-color);
+}
+
+.apexcharts-tooltip-text-y-label,
+.apexcharts-tooltip-text-y-value {
+  color: var(--white-color);
+}
+
+.apexcharts-xaxistooltip,
+.apexcharts-yaxistooltip {
+  background-color: var(--surface-raised-color);
+  border-color: var(--border-color);
+  color: var(--white-color);
 }
 

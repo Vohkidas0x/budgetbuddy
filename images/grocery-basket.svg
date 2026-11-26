@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#173c4a"/>
+      <stop offset="1" stop-color="#102235"/>
+    </linearGradient>
+    <linearGradient id="basket" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#baff5a"/>
+      <stop offset="1" stop-color="#27d8ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="24" fill="url(#bg)"/>
+  <circle cx="80" cy="80" r="53" fill="#0b1a29" opacity=".55"/>
+  <path d="M51 77l10-25m48 25-10-25" stroke="#eaf2f8" stroke-linecap="round" stroke-width="7"/>
+  <path d="M41 74h78l-8 49H49z" fill="url(#basket)" stroke="#d4ff8a" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M68 87v25m24-25v25" stroke="#102235" stroke-linecap="round" stroke-width="6" opacity=".7"/>
+  <circle cx="64" cy="46" r="13" fill="#ff758c"/>
+  <circle cx="91" cy="40" r="14" fill="#baff5a"/>
+  <path d="M90 25c1-8 8-11 13-8" fill="none" stroke="#27d8ca" stroke-linecap="round" stroke-width="4"/>
+  <path d="M52 136h56" stroke="#27d8ca" stroke-linecap="round" stroke-width="6"/>
+</svg>

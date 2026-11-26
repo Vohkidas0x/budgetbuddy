@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#27d8ca"/>
+      <stop offset="1" stop-color="#baff5a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="188" cy="37" r="18" fill="#baff5a" opacity=".16"/>
+  <path d="M25 42a10 10 0 0110-10h154a10 10 0 0110 10v87a10 10 0 01-10 10H35a10 10 0 01-10-10z" fill="#102235" stroke="#294156" stroke-width="3"/>
+  <path d="M25 56h174v25H25z" fill="url(#card)"/>
+  <circle cx="55" cy="111" r="18" fill="#27d8ca" opacity=".25"/>
+  <path d="M51 115v-8m8 8v-15m8 15V96" stroke="#baff5a" stroke-linecap="round" stroke-width="6"/>
+  <path d="M105 103h59m-59 16h39" stroke="#a5b7c8" stroke-linecap="round" stroke-width="5"/>
+  <path d="M169 24l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#27d8ca"/>
+</svg>

@@ -1,0 +1,3 @@
+Analyze this project. List all HTML pages, CSS and JS files, and how the pages link to each other. Note any broken links or typos in file names. Don't change anything yet.
+
+Rebrand this site as 'BudgetBuddy', a personal budgeting app for students in Estonia. Update the logo text, page titles, headings, menu labels and sample text on all six pages. Use EUR instead of USD. Fix all misspellings: rename transation-detail.html to transaction-detail.html and setting.html to settings.html, update every link and CSS class, and fix the visible text. Make aria-current follow the real active page. Don't change the visual design yet.
