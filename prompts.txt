@@ -1,3 +1,10 @@
-Analyze this project. List all HTML pages, CSS and JS files, and how the pages link to each other. Note any broken links or typos in file names. Don't change anything yet.
+1.Analyze this project. List all HTML pages, CSS and JS files, and how the pages link to each other. Note any broken links or typos in file names. Don't change anything yet.
 
-Rebrand this site as 'BudgetBuddy', a personal budgeting app for students in Estonia. Update the logo text, page titles, headings, menu labels and sample text on all six pages. Use EUR instead of USD. Fix all misspellings: rename transation-detail.html to transaction-detail.html and setting.html to settings.html, update every link and CSS class, and fix the visible text. Make aria-current follow the real active page. Don't change the visual design yet.
+2.Rebrand this site as 'BudgetBuddy', a personal budgeting app for students in Estonia. Update the logo text, page titles, headings, menu labels and sample text on all six pages. Use EUR instead of USD. Fix all misspellings: rename transation-detail.html to transaction-detail.html and setting.html to settings.html, update every link and CSS class, and fix the visible text. Make aria-current follow the real active page. Don't change the visual design yet.
+
+
+3.Restyle the whole site with a dark theme. Use a deep navy background, a teal/neon green accent color, and rounded cards with subtle glow shadows. Define colors in CSS variables at the top of css/tooplate-mini-finance.css and use them everywhere. Replace the fonts with Google Fonts: Poppins for headings and Inter for body text. Apply this consistently to all six pages, and make sure charts, forms, buttons, sidebar and dropdowns match the new theme.
+
+4.Replace all images used on the pages (logo, avatars, profile photo, any backgrounds) with new ones that fit the BudgetBuddy dark teal theme. Since you can't download photos, generate original SVG illustrations, avatars and a logo, save them in images/, and update every src and CSS reference on all six pages. Add a subtle animated gradient background to the page body that matches the theme. Delete any old image files that are no longer used. Add meaningful alt text to every image. Don't leave any broken image paths.
+
+5.Add animations in a new file js/animations.js, linked on all six pages: fade-in-up on cards when they scroll into view, a count-up animation for the balance numbers, hover lift effects on cards, and smooth page transitions. Respect prefers-reduced-motion. Don't break the existing charts or sidebar behavior.

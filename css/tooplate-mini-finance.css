@@ -37,6 +37,7 @@ https://www.tooplate.com/view/2135-mini-finance
   --green-glow-color:             rgba(186, 255, 90, 0.07);
   --page-gradient:                radial-gradient(ellipse at 12% 18%, var(--teal-glow-color) 0%, transparent 38%), radial-gradient(ellipse at 88% 78%, var(--green-glow-color) 0%, transparent 42%), linear-gradient(135deg, var(--body-bg-color), var(--background-alt-color), var(--body-bg-color));
   --card-shadow:                  0 12px 32px rgba(0, 0, 0, 0.22), 0 0 20px rgba(39, 216, 202, 0.07);
+  --card-shadow-hover:            0 16px 38px rgba(0, 0, 0, 0.26), 0 0 24px rgba(39, 216, 202, 0.13);
   --button-shadow:                0 0 18px rgba(186, 255, 90, 0.14);
   --focus-shadow:                 0 0 0 0.2rem rgba(39, 216, 202, 0.22);
   --grid-color:                   rgba(165, 183, 200, 0.16);
@@ -1216,6 +1217,17 @@ body {
   body {
     animation: none;
   }
+
+  .navbar,
+  .main-wrapper,
+  .custom-block,
+  .featured-box,
+  .animate-on-scroll {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 .navbar,
@@ -1555,6 +1567,69 @@ body {
   color: var(--p-color);
 }
 
+.footer-social-links {
+  display: inline-flex;
+  gap: 14px;
+  margin-left: 12px;
+}
+
+.footer-social-links a {
+  color: var(--primary-color);
+  font-size: var(--p-font-size);
+}
+
+.footer-social-links a:hover,
+.footer-social-links a:focus-visible {
+  color: var(--custom-btn-bg-color);
+}
+
+.custom-block-bottom-item .demo-action {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: var(--primary-color);
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  width: 100%;
+}
+
+.custom-block-bottom-item .demo-action:hover,
+.custom-block-bottom-item .demo-action:focus-visible {
+  color: var(--link-hover-color);
+}
+
+.search-result-highlight {
+  background-color: var(--custom-btn-bg-color);
+  border-radius: var(--border-radius-small);
+  box-shadow: var(--focus-shadow);
+  color: var(--button-text-color) !important;
+  padding: 2px 6px;
+}
+
+.site-feedback {
+  background-color: var(--surface-raised-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-medium);
+  bottom: 24px;
+  box-shadow: var(--card-shadow);
+  color: var(--heading-color);
+  max-width: min(420px, calc(100vw - 32px));
+  opacity: 0;
+  padding: 14px 18px;
+  pointer-events: none;
+  position: fixed;
+  right: 24px;
+  transform: translateY(8px);
+  transition: opacity 180ms ease, transform 180ms ease;
+  z-index: 1200;
+}
+
+.site-feedback.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .apexcharts-canvas,
 .apexcharts-canvas text,
 .apexcharts-tooltip,
@@ -1596,5 +1671,77 @@ body {
   background-color: var(--surface-raised-color);
   border-color: var(--border-color);
   color: var(--white-color);
+}
+
+.navbar,
+.main-wrapper {
+  animation: page-transition-in 360ms ease-out both;
+}
+
+.custom-block,
+.featured-box {
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 520ms ease, transform 520ms ease, box-shadow 260ms ease;
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (hover: hover) {
+  .custom-block:hover,
+  .featured-box:hover {
+    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-4px);
+  }
+
+  .animate-on-scroll.is-visible:hover {
+    transform: translateY(-4px);
+  }
+}
+
+body.page-is-leaving .navbar,
+body.page-is-leaving .main-wrapper {
+  animation: page-transition-out 180ms ease-in forwards;
+}
+
+@keyframes page-transition-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-transition-out {
+  to {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar,
+  .main-wrapper,
+  .custom-block,
+  .featured-box,
+  .animate-on-scroll,
+  body.page-is-leaving .navbar,
+  body.page-is-leaving .main-wrapper {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
