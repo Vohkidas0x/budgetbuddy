@@ -8,3 +8,7 @@
 4.Replace all images used on the pages (logo, avatars, profile photo, any backgrounds) with new ones that fit the BudgetBuddy dark teal theme. Since you can't download photos, generate original SVG illustrations, avatars and a logo, save them in images/, and update every src and CSS reference on all six pages. Add a subtle animated gradient background to the page body that matches the theme. Delete any old image files that are no longer used. Add meaningful alt text to every image. Don't leave any broken image paths.
 
 5.Add animations in a new file js/animations.js, linked on all six pages: fade-in-up on cards when they scroll into view, a count-up animation for the balance numbers, hover lift effects on cards, and smooth page transitions. Respect prefers-reduced-motion. Don't break the existing charts or sidebar behavior.
+
+6.Replace every href="#" and action="#" on all six pages with something that works. Add LinkedIn (www.linkedin.com/in/yunus-sadikhov) and GitHub (https://github.com/Vohkidas0x) icon links in the footer of every page, opening in a new tab with rel="noopener noreferrer". Remove the other social icons and the Upgrade button. Make Logout, the search box, and the notification and currency dropdowns either work with a simple demo behavior or remove them. Replace the tooplate.com footer link with my own footer: 'BudgetBuddy by Yunus Sadikhov'. Don't leave any dead links.
+
+7.

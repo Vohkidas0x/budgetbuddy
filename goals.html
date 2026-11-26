@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="Track your savings goals with BudgetBuddy, a personal budgeting app for students in Estonia.">
+        <meta name="author" content="Yunus Sadikhov">
+
+        <title>BudgetBuddy - Savings Goals</title>
+
+        <!-- CSS FILES -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+        <link href="css/tooplate-mini-finance.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="navbar sticky-top flex-md-nowrap">
+            <div class="col-md-3 col-lg-3 me-0 px-3 fs-6">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/budgetbuddy-logo.svg" class="brand-logo" alt="BudgetBuddy logo">
+                </a>
+            </div>
+
+            <button class="navbar-toggler position-absolute d-md-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <form class="custom-form header-form ms-lg-3 ms-md-3 me-lg-auto me-md-auto order-2 order-lg-0 order-md-0" action="index.html" method="get" role="search" data-site-search>
+                <input class="form-control" name="search" type="search" placeholder="Search this page" aria-label="Search this page">
+            </form>
+
+            <div class="navbar-nav me-lg-2">
+                <div class="nav-item text-nowrap d-flex align-items-center">
+                    <div class="dropdown px-3">
+                        <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Open account menu">
+                            <img src="images/avatar-liis.svg" class="profile-image img-fluid" alt="Illustrated portrait of Liis Tamm">
+                        </button>
+                        <ul class="dropdown-menu bg-white shadow">
+                            <li>
+                                <div class="dropdown-menu-profile-thumb d-flex">
+                                    <img src="images/avatar-liis.svg" class="profile-image img-fluid me-3" alt="Illustrated portrait of Liis Tamm">
+
+                                    <div class="d-flex flex-column">
+                                        <small>Liis</small>
+                                        <a href="mailto:liis.tamm@ut.ee">liis.tamm@ut.ee</a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="profile.html">
+                                    <i class="bi-person me-2"></i>
+                                    My Profile
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="settings.html">
+                                    <i class="bi-gear me-2"></i>
+                                    Preferences
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="help-center.html">
+                                    <i class="bi-question-circle me-2"></i>
+                                    Help Center
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container-fluid">
+            <div class="row">
+                <nav id="sidebarMenu" class="col-md-3 col-lg-3 d-md-block sidebar collapse">
+                    <div class="position-sticky py-4 px-3 sidebar-sticky">
+                        <ul class="nav flex-column h-100">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">
+                                    <i class="bi-house-fill me-2"></i>
+                                    Dashboard
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="wallet.html">
+                                    <i class="bi-wallet me-2"></i>
+                                    Transactions
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="goals.html">
+                                    <i class="bi-piggy-bank me-2"></i>
+                                    Savings Goals
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="profile.html">
+                                    <i class="bi-person me-2"></i>
+                                    My Profile
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="settings.html">
+                                    <i class="bi-gear me-2"></i>
+                                    Preferences
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="help-center.html">
+                                    <i class="bi-question-circle me-2"></i>
+                                    Help
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+
+                <main class="main-wrapper col-md-9 ms-sm-auto py-4 col-lg-9 px-md-4 border-start">
+                    <div class="title-group mb-3">
+                        <h1 class="h2 mb-0">Savings goals</h1>
+                        <small class="text-muted">Save at your own pace for the things that matter.</small>
+                    </div>
+
+                    <section class="row my-4" aria-label="Savings overview">
+                        <div class="col-12">
+                            <div class="custom-block goals-overview">
+                                <small>Saved across all goals</small>
+                                <h2 class="my-2">€2,290</h2>
+                                <p>Three goals in progress. Every euro brings you closer.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="row g-4 mb-4" aria-label="Your savings goals">
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="custom-block goal-card">
+                                <div class="goal-card-header">
+                                    <span class="goal-icon" aria-hidden="true"><i class="bi-laptop"></i></span>
+                                    <div>
+                                        <h2 class="h5 goal-card-title">Laptop for university</h2>
+                                        <p class="goal-target">Target: €1,200</p>
+                                    </div>
+                                </div>
+                                <div class="goal-progress-label">
+                                    <strong>€420 saved</strong>
+                                    <span>35%</span>
+                                </div>
+                                <div class="goal-progress-track" role="progressbar" aria-label="Laptop savings progress" aria-valuenow="420" aria-valuemin="0" aria-valuemax="1200">
+                                    <span class="goal-progress-fill" style="width: 35%"></span>
+                                </div>
+                                <p class="goal-due">Keep saving for your next semester.</p>
+                            </article>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="custom-block goal-card">
+                                <div class="goal-card-header">
+                                    <span class="goal-icon" aria-hidden="true"><i class="bi-airplane"></i></span>
+                                    <div>
+                                        <h2 class="h5 goal-card-title">Summer trip</h2>
+                                        <p class="goal-target">Target: €800</p>
+                                    </div>
+                                </div>
+                                <div class="goal-progress-label">
+                                    <strong>€520 saved</strong>
+                                    <span>65%</span>
+                                </div>
+                                <div class="goal-progress-track" role="progressbar" aria-label="Summer trip savings progress" aria-valuenow="520" aria-valuemin="0" aria-valuemax="800">
+                                    <span class="goal-progress-fill" style="width: 65%"></span>
+                                </div>
+                                <p class="goal-due">A little more for your summer plans.</p>
+                            </article>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="custom-block goal-card">
+                                <div class="goal-card-header">
+                                    <span class="goal-icon" aria-hidden="true"><i class="bi-shield-check"></i></span>
+                                    <div>
+                                        <h2 class="h5 goal-card-title">Emergency fund</h2>
+                                        <p class="goal-target">Target: €3,000</p>
+                                    </div>
+                                </div>
+                                <div class="goal-progress-label">
+                                    <strong>€1,350 saved</strong>
+                                    <span>45%</span>
+                                </div>
+                                <div class="goal-progress-track" role="progressbar" aria-label="Emergency fund savings progress" aria-valuenow="1350" aria-valuemin="0" aria-valuemax="3000">
+                                    <span class="goal-progress-fill" style="width: 45%"></span>
+                                </div>
+                                <p class="goal-due">Build a buffer for unexpected costs.</p>
+                            </article>
+                        </div>
+                    </section>
+
+                    <footer class="site-footer">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-12 col-12">
+                                    <p class="copyright-text">BudgetBuddy by Yunus Sadikhov <span class="footer-social-links"><a href="https://www.linkedin.com/in/yunus-sadikhov/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi-linkedin" aria-hidden="true"></i><span class="visually-hidden">LinkedIn</span></a><a href="https://github.com/Vohkidas0x" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a></span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
+                </main>
+            </div>
+        </div>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/custom.js"></script>
+        <script src="js/animations.js"></script>
+        <script src="js/site-actions.js"></script>
+    </body>
+</html>

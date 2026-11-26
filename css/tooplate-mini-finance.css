@@ -1745,3 +1745,78 @@ body.page-is-leaving .main-wrapper {
   }
 }
 
+.goal-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin-bottom: 0;
+}
+
+.goal-card-header {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.goal-icon {
+  align-items: center;
+  background-color: var(--primary-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-medium);
+  color: var(--primary-color);
+  display: inline-flex;
+  flex: 0 0 52px;
+  font-size: 24px;
+  height: 52px;
+  justify-content: center;
+  width: 52px;
+}
+
+.goal-card-title {
+  margin: 0 0 4px;
+}
+
+.goal-target,
+.goal-due {
+  color: var(--p-color);
+  margin: 0;
+}
+
+.goal-progress-label {
+  align-items: baseline;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.goal-progress-label strong {
+  color: var(--heading-color);
+}
+
+.goal-progress-label span {
+  color: var(--primary-color);
+  font-weight: var(--font-weight-bold);
+}
+
+.goal-progress-track {
+  background-color: var(--input-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-large);
+  height: 12px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.goal-progress-fill {
+  background: linear-gradient(90deg, var(--primary-color), var(--custom-btn-bg-color));
+  border-radius: inherit;
+  box-shadow: 0 0 16px var(--teal-glow-color);
+  display: block;
+  height: 100%;
+}
+
+.goal-due {
+  margin-top: 20px;
+}
+
